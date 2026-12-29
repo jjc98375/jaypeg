@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaypeg support and privacy</title>
+<meta name="description" content="Help, contact and privacy policy for Jaypeg, the HEIC to JPG converter for Mac.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink: #14224A; --jay: #1F55C9; --page: #fff; --text: #1d2433; --rule: #dfe4ee; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --page: #10182f; --text: #e6eaf5; --jay: #8fb6ff; --rule: #2b3759; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.6 -apple-system, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", sans-serif; }
+  header { background: linear-gradient(#FFD966, #FBBB3F); color: var(--ink); }
+  header div, main { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  header div { display: flex; align-items: center; gap: 20px; padding-block: 32px; }
+  header img { width: 96px; height: 96px; }
+  h1, h2, h3 { font-family: ui-rounded, "SF Pro Rounded", -apple-system, "Apple SD Gothic Neo", sans-serif; line-height: 1.25; text-wrap: balance; }
+  h1 { margin: 0; font-size: 34px; }
+  header p { margin: 4px 0 0; }
+  h2 { margin: 0 0 8px; font-size: 26px; }
+  h3 { margin: 28px 0 4px; font-size: 19px; }
+  p { margin: 0 0 12px; }
+  section { padding-block: 40px; word-break: keep-all; overflow-wrap: anywhere; }
+  section + section { border-top: 1px solid var(--rule); }
+  a { color: var(--jay); }
+  header a { color: var(--ink); }
+  a:focus-visible { outline: 3px solid var(--jay); outline-offset: 3px; border-radius: 2px; }
+</style>
+</head>
+<body>
+<header><div>
+  <img src="icon.png" alt="">
+  <div style="display:block;padding:0;margin:0">
+    <h1>Jaypeg</h1>
+    <p>HEIC to JPG for Mac. <a href="#ko" lang="ko" hreflang="ko">한국어</a></p>
+  </div>
+</div></header>
+<main>
+<section id="support">
+  <h2>Support</h2>
+  <p>Ask a question or report a problem on the <a href="https://github.com/jjc98375/jaypeg/issues">Jaypeg support board</a>. Posts there are public, so leave out personal photos and details.</p>
+  <h3>Where do converted photos go?</h3>
+  <p>Into a folder named Jaypeg inside Downloads. You can pick another place under “Save to”.</p>
+  <h3>Why does Jaypeg ask to use a folder?</h3>
+  <p>macOS lets an app save only where you allow it. Jaypeg asks once for each folder when you save next to your originals.</p>
+  <h3>A photo is marked as damaged</h3>
+  <p>Part of the file is missing, often because a copy was interrupted. Copy it from your iPhone again.</p>
+  <h3>How do I convert photos from the Photos app?</h3>
+  <p>In Photos, choose File &gt; Export &gt; Export Unmodified Original. Then drop the exported folder on Jaypeg.</p>
+</section>
+<section id="privacy">
+  <h2>Privacy policy</h2>
+  <p>Jaypeg does not collect any data.</p>
+  <p>Photos are converted on your Mac. Jaypeg does not connect to the internet, has no account, and contains no analytics, advertising or third-party code. Your settings, and the folders you allow Jaypeg to use, are stored only on your Mac.</p>
+  <p>Apple handles App Store payments under its own privacy policy. The support board is hosted by GitHub, and GitHub’s privacy policy applies to what you post there.</p>
+  <p>Effective December 29, 2026.</p>
+</section>
+<section id="ko" lang="ko">
+  <h2>지원</h2>
+  <p>질문이나 문제는 <a href="https://github.com/jjc98375/jaypeg/issues">Jaypeg 지원 게시판</a>에 남겨주세요. 글이 모두에게 공개되니 개인적인 사진이나 정보는 올리지 마세요.</p>
+  <h3>변환한 사진은 어디에 저장되나요?</h3>
+  <p>다운로드 폴더 안의 Jaypeg 폴더에 저장돼요. ‘저장 위치’에서 다른 곳을 고를 수 있어요.</p>
+  <h3>왜 폴더 사용을 허용하라고 하나요?</h3>
+  <p>macOS에서는 허용한 곳에만 앱이 저장할 수 있어요. 원본 옆에 저장할 때 폴더마다 한 번만 물어봐요.</p>
+  <h3>사진이 손상됐다고 나와요</h3>
+  <p>복사가 중간에 끊겨서 파일 일부가 빠진 경우가 많아요. 아이폰에서 다시 복사해 보세요.</p>
+  <h3>사진 앱에 있는 사진은 어떻게 변환하나요?</h3>
+  <p>사진 앱에서 파일 &gt; 내보내기 &gt; 무수정 원본 내보내기를 선택한 다음, 내보낸 폴더를 Jaypeg에 놓으세요.</p>
+</section>
+<section id="ko-privacy" lang="ko">
+  <h2>개인정보 처리방침</h2>
+  <p>Jaypeg는 어떤 데이터도 수집하지 않습니다.</p>
+  <p>사진은 사용자의 Mac에서 변환됩니다. Jaypeg는 인터넷에 연결하지 않으며, 계정이 없고, 분석 도구나 광고, 외부 업체의 코드를 포함하지 않습니다. 설정과 사용을 허용한 폴더 정보는 사용자의 Mac에만 저장됩니다.</p>
+  <p>App Store 결제는 Apple의 개인정보 처리방침에 따라 Apple이 처리합니다. 지원 게시판은 GitHub에서 운영되며, 게시판에 올린 내용에는 GitHub의 개인정보 처리방침이 적용됩니다.</p>
+  <p>시행일: 2026년 12월 29일</p>
+</section>
+</main>
+</body>
+</html>
